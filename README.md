@@ -15,28 +15,6 @@
   />
 </picture>
 
-```text
-             .',;::::;,'.
-         .';:cccccccccccc:;,.
-      .;cccccccccccccccccccccc;.
-    .:cccccccccccccccccccccccccc:.        kevin@fjhwajda
-  .;ccccccccccccc;.:dddl:.;ccccccc;.      ──────────────────────────────
- .:ccccccccccccc;OWMKOOXMWd;ccccccc:.     role      Apprentice (CH)
-.:ccccccccccccc;KMMc;cc;xMMc;ccccccc:.    os        Fedora · CachyOS
-,cccccccccccccc;MMM.;cc;;WW:;cccccccc,    stack     Rust · Shell · YAML
-:cccccccccccccc;MMM.;cccccccccccccccc:    focus     Security · Minimalism
-:ccccccc;oxOOOo;MMM000k.;cccccccccccc:    editor    VS Code / Code OSS
-cccccc;0MMKxdd:;MMMkddc.;cccccccccccc;    mood      Linuxing.
-ccccc;XMO';cccc;MMM.;cccccccccccccccc'    uptime    Gaming in between
-ccccc;MMo;ccccc;MMW.;ccccccccccccccc;     ──────────────────────────────
-ccccc;0MNc.ccc.xMMd;ccccccccccccccc;      cipher    SGVsbG8gRnJpZW5k
-cccccc;dNMWXXXWM0:;cccccccccccccc:,
-cccccccc;.:odl:.;cccccccccccccc:,.
-ccccccccccccccccccccccccccccc:'.
-:ccccccccccccccccccccccc:;,..
- ':cccccccccccccccc::;,.
-```
-
 ![Fedora](https://img.shields.io/badge/Fedora-161b22?style=flat-square&logo=fedora&logoColor=51A2DA)
 ![CachyOS](https://img.shields.io/badge/CachyOS-161b22?style=flat-square&logo=cachyos&logoColor=00AA88)
 ![Rust](https://img.shields.io/badge/Rust-161b22?style=flat-square&logo=rust&logoColor=DEA584)
