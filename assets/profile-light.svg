@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="272" viewBox="0 0 840 272" role="img" aria-label="Kevin (@fjhwajda) profile card">
+  <defs>
+    <clipPath id="p1"><rect x="0.5" y="0.5" width="467" height="271" rx="9.5"/></clipPath>
+    <clipPath id="p2"><rect x="482.5" y="0.5" width="357" height="128" rx="9.5"/></clipPath>
+    <clipPath id="p3"><rect x="482.5" y="143.5" width="357" height="128" rx="9.5"/></clipPath>
+  </defs>
+
+  <style>
+    text {
+      font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+  </style>
+
+  <!-- Pane 01: whoami -->
+  <g clip-path="url(#p1)">
+    <rect x="0" y="0" width="468" height="272" fill="#ffffff"/>
+    <rect x="0" y="0" width="468" height="32" fill="#f6f8fa"/>
+    <line x1="0" y1="32" x2="468" y2="32" stroke="#d0d7de" stroke-width="1"/>
+    <text x="16" y="20" font-size="11.5" fill="#6e7781"><tspan fill="#1a7f37" font-weight="600">01</tspan> · whoami</text>
+    <text x="452" y="20" font-size="11.5" fill="#6e7781" text-anchor="end">~/fjhwajda</text>
+
+    <text x="24" y="69" font-size="27" font-weight="700" fill="#1f2328">Kevin<tspan dx="10" font-size="13" font-weight="400" fill="#6e7781">@fjhwajda</tspan></text>
+    <text x="24" y="96" font-size="13" fill="#57606a">Apprentice by day. Linuxer by night.</text>
+    <text x="24" y="116" font-size="13" fill="#57606a">Gaming in between.</text>
+
+    <line x1="24" y1="134" x2="444" y2="134" stroke="#eaeef2" stroke-width="1"/>
+
+    <text x="24" y="160" font-size="12.5" fill="#6e7781">location</text>
+    <text x="128" y="160" font-size="12.5" fill="#1f2328">Switzerland</text>
+
+    <text x="24" y="183" font-size="12.5" fill="#6e7781">system</text>
+    <text x="128" y="183" font-size="12.5" fill="#1f2328">Linux</text>
+
+    <text x="24" y="206" font-size="12.5" fill="#6e7781">cipher</text>
+    <text x="128" y="206" font-size="12.5" fill="#1a7f37">SGVsbG8gRnJpZW5k</text>
+
+    <line x1="24" y1="226" x2="444" y2="226" stroke="#eaeef2" stroke-width="1"/>
+
+    <text x="24" y="251" font-size="11.5" fill="#bc4c00">#![forbid(bloat)]</text>
+    <text x="444" y="251" font-size="11.5" fill="#1a7f37" text-anchor="end">exit 0</text>
+  </g>
+  <rect x="0.5" y="0.5" width="467" height="271" rx="9.5" fill="none" stroke="#d0d7de" stroke-width="1"/>
+
+  <!-- Pane 02: stack -->
+  <g clip-path="url(#p2)">
+    <rect x="482" y="0" width="358" height="129" fill="#ffffff"/>
+    <rect x="482" y="0" width="358" height="32" fill="#f6f8fa"/>
+    <line x1="482" y1="32" x2="840" y2="32" stroke="#d0d7de" stroke-width="1"/>
+    <text x="498" y="20" font-size="11.5" fill="#6e7781"><tspan fill="#bc4c00" font-weight="600">02</tspan> · stack</text>
+    <text x="824" y="20" font-size="11.5" fill="#6e7781" text-anchor="end">minimal</text>
+
+    <rect x="504" y="48" width="98" height="28" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+    <circle cx="517" cy="62" r="3" fill="#bc4c00"/>
+    <text x="527" y="66" font-size="11.5" fill="#1f2328">Rust</text>
+    <rect x="612" y="48" width="98" height="28" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+    <circle cx="625" cy="62" r="3" fill="#1a7f37"/>
+    <text x="635" y="66" font-size="11.5" fill="#1f2328">Linux</text>
+    <rect x="720" y="48" width="98" height="28" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+    <circle cx="733" cy="62" r="3" fill="#1a7f37"/>
+    <text x="743" y="66" font-size="11.5" fill="#1f2328">Shell</text>
+    <rect x="504" y="84" width="98" height="28" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+    <circle cx="517" cy="98" r="3" fill="#57606a"/>
+    <text x="527" y="102" font-size="11.5" fill="#1f2328">YAML</text>
+    <rect x="612" y="84" width="98" height="28" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+    <circle cx="625" cy="98" r="3" fill="#cf222e"/>
+    <text x="635" y="102" font-size="11.5" fill="#1f2328">Git</text>
+    <rect x="720" y="84" width="98" height="28" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+    <circle cx="733" cy="98" r="3" fill="#8250df"/>
+    <text x="743" y="102" font-size="11.5" fill="#1f2328">Security</text>
+  </g>
+  <rect x="482.5" y="0.5" width="357" height="128" rx="9.5" fill="none" stroke="#d0d7de" stroke-width="1"/>
+
+  <!-- Pane 03: main.rs -->
+  <g clip-path="url(#p3)">
+    <rect x="482" y="143" width="358" height="129" fill="#ffffff"/>
+    <rect x="482" y="143" width="358" height="32" fill="#f6f8fa"/>
+    <line x1="482" y1="175" x2="840" y2="175" stroke="#d0d7de" stroke-width="1"/>
+    <text x="498" y="163" font-size="11.5" fill="#6e7781"><tspan fill="#8250df" font-weight="600">03</tspan> · main.rs</text>
+    <text x="824" y="163" font-size="11.5" fill="#6e7781" text-anchor="end">utf-8</text>
+
+    <text x="504" y="198" font-size="12" fill="#1f2328"><tspan fill="#8250df">fn</tspan> main() {</text>
+    <text x="504" y="217" font-size="12" fill="#1f2328"><tspan xml:space="preserve">    </tspan><tspan fill="#8250df">let</tspan> mode = <tspan fill="#116329">"linuxing"</tspan>;</text>
+    <text x="504" y="236" font-size="12" fill="#1f2328"><tspan xml:space="preserve">    </tspan><tspan fill="#8250df">let</tspan> control = <tspan fill="#bc4c00">None</tspan>;<tspan dx="7" fill="#6e7781">// illusion</tspan></text>
+    <text x="504" y="255" font-size="12" fill="#1f2328">}</text>
+  </g>
+  <rect x="482.5" y="143.5" width="357" height="128" rx="9.5" fill="none" stroke="#d0d7de" stroke-width="1"/>
+</svg>

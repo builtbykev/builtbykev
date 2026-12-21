@@ -3,25 +3,20 @@
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2600&pause=1600&color=3FB950&width=640&height=36&lines=kevin%40fedora%3A~%24+echo+SGVsbG8gRnJpZW5k+%7C+base64+-d;Hello%2C+Friend."
+    srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2600&pause=1600&color=3FB950&width=640&height=36&lines=kevin%40linux%3A~%24+echo+SGVsbG8gRnJpZW5k+%7C+base64+-d;Hello%2C+Friend."
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2600&pause=1600&color=1A7F37&width=640&height=36&lines=kevin%40fedora%3A~%24+echo+SGVsbG8gRnJpZW5k+%7C+base64+-d;Hello%2C+Friend."
+    srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2600&pause=1600&color=1A7F37&width=640&height=36&lines=kevin%40linux%3A~%24+echo+SGVsbG8gRnJpZW5k+%7C+base64+-d;Hello%2C+Friend."
   />
   <img
     alt="Hello Friend"
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2600&pause=1600&color=3FB950&width=640&height=36&lines=kevin%40fedora%3A~%24+echo+SGVsbG8gRnJpZW5k+%7C+base64+-d;Hello%2C+Friend."
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2600&pause=1600&color=3FB950&width=640&height=36&lines=kevin%40linux%3A~%24+echo+SGVsbG8gRnJpZW5k+%7C+base64+-d;Hello%2C+Friend."
   />
 </picture>
 
-![Fedora](https://img.shields.io/badge/Fedora-161b22?style=flat-square&logo=fedora&logoColor=51A2DA)
-![CachyOS](https://img.shields.io/badge/CachyOS-161b22?style=flat-square&logo=cachyos&logoColor=00AA88)
-![Rust](https://img.shields.io/badge/Rust-161b22?style=flat-square&logo=rust&logoColor=DEA584)
-![Shell](https://img.shields.io/badge/Shell-161b22?style=flat-square&logo=gnubash&logoColor=3FB950)
-![YAML](https://img.shields.io/badge/YAML-161b22?style=flat-square&logo=yaml&logoColor=8B949E)
-![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=F05032)
-
----
-
-<sub><code>exit 0</code> · Switzerland · <code>Linuxing.</code></sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-light.svg" />
+  <img alt="Kevin (@fjhwajda)" src="./assets/profile-dark.svg" width="100%" />
+</picture>
