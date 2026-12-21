@@ -22,16 +22,6 @@
 ![YAML](https://img.shields.io/badge/YAML-161b22?style=flat-square&logo=yaml&logoColor=8B949E)
 ![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=F05032)
 
-<details>
-<summary><code>$ cat ~/.note</code></summary>
-
-```text
-"Control is an illusion."
-Keep your configs declarative, your ports closed, and your backups tested.
-```
-
-</details>
-
 ---
 
 <sub><code>exit 0</code> · Switzerland · <code>Linuxing.</code></sub>
