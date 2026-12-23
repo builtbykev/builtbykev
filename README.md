@@ -15,8 +15,13 @@
   />
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-light.svg" />
-  <img alt="Kevin (@fjhwajda)" src="./assets/profile-dark.svg" width="100%" />
-</picture>
+![Fedora](https://img.shields.io/badge/Fedora-161b22?style=flat-square&logo=fedora&logoColor=51A2DA)
+![CachyOS](https://img.shields.io/badge/CachyOS-161b22?style=flat-square&logo=cachyos&logoColor=00AA88)
+![Rust](https://img.shields.io/badge/Rust-161b22?style=flat-square&logo=rust&logoColor=DEA584)
+![Shell](https://img.shields.io/badge/Shell-161b22?style=flat-square&logo=gnubash&logoColor=3FB950)
+![YAML](https://img.shields.io/badge/YAML-161b22?style=flat-square&logo=yaml&logoColor=8B949E)
+![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=F05032)
+
+---
+
+<sub><code>exit 0</code> · Switzerland · <code>Linuxing.</code></sub>
